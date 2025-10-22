@@ -14,6 +14,10 @@ Developed by [Janko](https://github.com/jankoczanik)
 - Uses MoviePy and PIL to compose video & audio
 - Outputs MP4 videos with Minecraft parkour footage
 
+## Example
+
+[![Watch on YouTube](https://img.youtube.com/vi/MmezOZwWoCQ/0.jpg)](https://youtube.com/shorts/MmezOZwWoCQ)
+
 ## How to Use:
 
 1. Clone the repository
@@ -27,10 +31,6 @@ Developed by [Janko](https://github.com/jankoczanik)
 `python main.py`
 
 5. Follow the prompts to generate videos
-
-## Example Video
-
-[![Watch on YouTube](https://img.youtube.com/vi/MmezOZwWoCQ/0.jpg)](https://youtube.com/shorts/MmezOZwWoCQ)
 
 ## Requirements:
 
