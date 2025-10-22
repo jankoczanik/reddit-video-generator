@@ -41,12 +41,12 @@ Developed by [Janko](https://github.com/jankoczanik)
 - Pillow
 - Requests
 - Pydub
-- [https://ffmpeg.org/download.html](ffmpeg).
+- [ffmpeg](https://ffmpeg.org/download.html).
 
 ## Credits:
 
 - Reddit content accessed via public endpoints
-- Text-to-speech powered by [https://pypi.org/project/gTTS/](gTTS)
-- Subtitles powered by [https://github.com/openai/whisper](OpenAI Whisper)
-- Video composition powered by [https://zulko.github.io/moviepy/](MoviePy)
-- Minecraft footage sourced from [https://ko-fi.com/s/cbb3540a01][Ko-fi]
+- Text-to-speech powered by [gTTS](https://pypi.org/project/gTTS/)
+- Subtitles powered by [OpenAI Whisper](https://github.com/openai/whisper)
+- Video composition powered by [MoviePy](https://zulko.github.io/moviepy/)
+- Minecraft footage sourced from [Ko-fi](https://ko-fi.com/s/cbb3540a01)
